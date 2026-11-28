@@ -1,10 +1,67 @@
 # 領導者全球趨勢雷達｜2026-11-28
 
-本週完整摘要請見網站首頁與各趨勢詳情；資料包含 6 則領導者必讀、Joyce 本週判讀、6 項下游學習機會與來源連結。
+## 本週領導者必讀
 
-- [World Bank：Global Monthly November–December 2026](https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf)
-- [The Conference Board：CEO Confidence for Europe](https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026)
-- [BIS：Potential Financial Stability Implications of AI](https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence.pdf)
-- [European Commission：One Europe, One Market](https://commission.europa.eu/topics/competitiveness/one-europe-one-market-roadmap_en)
-- [PwC：2026 Trust in Leadership Study](https://www.pwc.com/us/en/leadership-center/ceo/trust-in-leadership-what-employees-expect.html)
-- [The Conference Board：Fewer Fresh Faces Entering Corporate Boardrooms](https://www.conference-board.org/press/fewer-fresh-faces-are-entering-corporate-boardrooms)
+1. **歐洲 CEO 信心回升但仍未跨過中性：投資應採分段承諾**
+   - 全球訊號：歐洲 CEO 信心由 40 回升至 47，但連續第五次低於中性值 50；能源成本壓力未消失。這是方向性調查，非全市場預測。
+   - 管理意義：管理判讀：信心改善不等於可以一次押注；資本支出、招募與庫存要設計為隨訊號加碼的承諾。
+   - 台灣意義：台灣企業對歐客戶應把訂單、庫存、融資成本與能源附加費拆成週期訊號，不以單一景氣敘事決策。
+   - [來源](https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026)
+2. **AI 供應鏈帶動貿易，但交期壓力同步升高：成長與瓶頸要一起看**
+   - 全球訊號：世界銀行指出全球貨品貿易 8 月年增 6.9%，先進亞洲的出口成長接近 18%；同時供應商交期與中東航運干擾顯示供應鏈壓力仍在。
+   - 管理意義：管理判讀：AI 相關需求可支撐訂單，但不能把高成長誤判為交期、零組件與營運資金沒有瓶頸。
+   - 台灣意義：台灣科技供應鏈應把需求上修與交付能力拆開管理，並檢查料件、航運、信用與產能的共同限制。
+   - [來源](https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf)
+3. **電力韌性成為營運基礎設施：把斷電風險放進營運承諾**
+   - 全球訊號：IEA 新設能源韌性觀測站；其追蹤顯示自 2022 年已記錄 150 多國約 3,000 起由極端天候及其他天然災害造成的停電事件。
+   - 管理意義：管理判讀：電力中斷不是廠務備援問題，而是客戶承諾、資料可用性、保險與董事會風險議程。
+   - 台灣意義：台灣企業應以關鍵場址為單位，量化恢復時間、備援電力、供應商與客戶服務的連動。
+   - [來源](https://www.iea.org/news/iea-launches-global-observatory-to-help-strengthen-energy-sector-resilience)
+4. **領導者耗竭與信任正在侵蝕執行力：接班梯隊是營運風險**
+   - 全球訊號：DDI 對逾 11,000 名領導者與 2,500 名 HR 專業人士的研究指出，近五分之一領導者經常感到耗竭；信任高的領導者更可能讓決策被落實。
+   - 管理意義：管理判讀：反覆重組與高變動環境下，主管容量、信任與接班品質直接決定策略是否落地。
+   - 台灣意義：台灣企業在轉型或接班期，應同時追蹤關鍵主管負荷、授權跨度、離職風險及下一層領導者準備度。
+   - [來源](https://de.ddi.com/about/media/global-leadership-forecast-2027)
+5. **AI 資本熱必須連結融資與資安壓力測試：成長不等於安全**
+   - 全球訊號：BIS 指出 AI 投資的過度投資、複雜債務與循環投資關係可能遮蔽集中風險；更自主的代理式金融交易也帶來營運、資安與法律問題。
+   - 管理意義：管理判讀：AI 投資案不只問技術報酬，還要問融資結構、集中度、退出條件與資安責任。
+   - 台灣意義：台灣董事會應把 AI 資本支出與供應商依賴、雲端集中、資安及現金流壓力放在同一張審查表。
+   - [來源](https://www.bis.org/speeches/20261103-navigating-financial-stability-age-ai)
+6. **歐盟 AI Act 已進入執法階段：技術文件要變成可被查核的營運能力**
+   - 全球訊號：歐盟 AI Office 與會員國主管機關自 2026 年 8 月起具執法權，可要求資訊、模型評估與矯正措施；GPAI 相關違規可受罰。
+   - 管理意義：管理判讀：合規不再只是法務清單，而是能否快速提出技術、供應商、透明度與責任證據的營運能力。
+   - 台灣意義：台灣對歐 AI 供應商應把模型來源、用途、風險評估、客戶告知與事件回應做成可更新的證據包。
+   - [來源](https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act)
+7. **AI 價值卡在組織設計：代理式工作需要重寫權責與人才系統**
+   - 全球訊號：McKinsey 提醒，AI 從個人生產力走向組織價值，需要把工作改以成果而非既有部門切分，並同步重建人才、變革與責任機制。
+   - 管理意義：管理判讀：AI 專案若不改權責、流程與主管角色，工具使用增加也難形成可持續的經營成果。
+   - 台灣意義：台灣企業可先選一條端到端流程，明確界定人與 agent 的決策權、覆核與例外處理，再擴大複製。
+   - [來源](https://www.mckinsey.com/~/media/mckinsey/email/leadingoff/2026/11/2026-11-16a.html)
+
+## Joyce 本週判讀
+
+Joyce 觀點草稿：本週要管理的不是單一風險，而是「成長、韌性與組織容量」是否被放進同一套營運節奏。AI 供應鏈的需求仍強，卻同時拉長交期與資本壓力；能源與法規把外部衝擊推進日常決策；而主管耗竭與權責不清，會讓任何投資無法落地。
+
+- 需求回升與供應瓶頸可以同時存在；CEO 要把訂單、交期、庫存與現金當作一個系統。
+- 能源韌性要用關鍵場址的服務復原與客戶承諾衡量，不只看採購價格。
+- 主管耗竭與高層信任是策略執行的領先指標，應納入接班與組織健康儀表板。
+- AI 投資應同時接受財務、資安、組織與合規壓力測試。
+- 對歐市場的差異化，將取決於是否具備持續更新的證據鏈與可驗收交付。
+
+## 新增／升溫主題
+
+- **歐洲 CEO 信心回升但仍未跨過中性：投資應採分段承諾**：台灣企業對歐客戶應把訂單、庫存、融資成本與能源附加費拆成週期訊號，不以單一景氣敘事決策。
+- **AI 供應鏈帶動貿易，但交期壓力同步升高：成長與瓶頸要一起看**：台灣科技供應鏈應把需求上修與交付能力拆開管理，並檢查料件、航運、信用與產能的共同限制。
+- **電力韌性成為營運基礎設施：把斷電風險放進營運承諾**：台灣企業應以關鍵場址為單位，量化恢復時間、備援電力、供應商與客戶服務的連動。
+- **領導者耗竭與信任正在侵蝕執行力：接班梯隊是營運風險**：台灣企業在轉型或接班期，應同時追蹤關鍵主管負荷、授權跨度、離職風險及下一層領導者準備度。
+- **AI 資本熱必須連結融資與資安壓力測試：成長不等於安全**：台灣董事會應把 AI 資本支出與供應商依賴、雲端集中、資安及現金流壓力放在同一張審查表。
+- **歐盟 AI Act 已進入執法階段：技術文件要變成可被查核的營運能力**：台灣對歐 AI 供應商應把模型來源、用途、風險評估、客戶告知與事件回應做成可更新的證據包。
+- **AI 價值卡在組織設計：代理式工作需要重寫權責與人才系統**：台灣企業可先選一條端到端流程，明確界定人與 agent 的決策權、覆核與例外處理，再擴大複製。
+
+## 待確認
+
+- Joyce 觀點為編輯草稿，待本人確認語氣與判斷。
+- The Conference Board、DDI 與 McKinsey 研究為調查或觀點材料，不宜直接外推所有台灣企業。
+- 世界銀行月報為全球聚合訊號，個別產業與客戶訂單仍需自行驗證。
+- EU AI Act 執法細節與個案適用性應由法律顧問確認。
+- 本輪未把付費媒體全文、影片互動或社群聲量作為核心證據。

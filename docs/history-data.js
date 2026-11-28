@@ -6,143 +6,500 @@ window.LEADER_TREND_HISTORY = {
       "date": "2026-11-28",
       "label": "2026-11-28 完整週報",
       "status": "complete",
-      "summary": "Joyce 觀點草稿：本週的關鍵不是景氣好或壞，而是『繁榮高度集中、信心局部修復、風險開始跨表移動』。AI 供應鏈仍推動貿易，卻也把債務、能源與客戶集中度帶進董事會；歐洲投資氣氛回暖，但政策與市場整合能力決定誰能取得成長；組織端則提醒，領導者若只談效率、不談代價，信任與治理會成為轉型上限。",
+      "summary": "Joyce 觀點草稿：本週要管理的不是單一風險，而是「成長、韌性與組織容量」是否被放進同一套營運節奏。AI 供應鏈的需求仍強，卻同時拉長交期與資本壓力；能源與法規把外部衝擊推進日常決策；而主管耗竭與權責不清，會讓任何投資無法落地。",
       "interpretation": [
-        "全球貿易的強，不等於所有產業都強；CEO 必須把 AI 與非 AI 景氣拆開管理。",
-        "歐洲 CEO 信心回升仍低於中性線，適合分段投資，不適合用單一樂觀敘事擴張。",
-        "AI 已從科技投資題進入資產負債表與金融穩定題，供應鏈也要壓測客戶融資品質。",
-        "歐洲競爭力政策把合規、資本與基礎建設綁在一起，市場進入策略不能只交給法務。",
-        "轉型的社會契約正在變重要：員工信任與董事會能力更新會決定策略能否落地。"
+        "需求回升與供應瓶頸可以同時存在；CEO 要把訂單、交期、庫存與現金當作一個系統。",
+        "能源韌性要用關鍵場址的服務復原與客戶承諾衡量，不只看採購價格。",
+        "主管耗竭與高層信任是策略執行的領先指標，應納入接班與組織健康儀表板。",
+        "AI 投資應同時接受財務、資安、組織與合規壓力測試。",
+        "對歐市場的差異化，將取決於是否具備持續更新的證據鏈與可驗收交付。"
       ],
       "discussionPrompts": [
-        "我們的成長判斷，有多少其實只來自 AI 供應鏈？",
-        "歐洲信心回升時，哪些投資可以先恢復、哪些仍要等待訂單？",
-        "若 AI 資本支出降速，哪個客戶與產能承諾最先影響現金？",
-        "進入歐洲市場時，我們把政策當合規成本，還是成長通路？",
-        "轉型溝通是否誠實說明工作改變、風險與責任？"
+        "訂單成長時，我們的交期、料件與營運資金哪一項最先成為瓶頸？",
+        "關鍵場址失電後，對客戶承諾的恢復時間是否被量化？",
+        "高階團隊是否看得見主管負荷、授權跨度與接班風險？",
+        "AI 專案若無法證明可負擔、可治理、可停止，是否應延後加碼？",
+        "對歐 AI 產品能否在一週內提供可查核的技術與責任證據？"
       ],
       "mustReads": [
         {
           "id": "read-20261128-1",
           "rank": 1,
-          "trendId": "worldbank-trade-ai-concentration-20261128",
-          "headline": "全球貿易仍強，但成長高度集中：AI 供應鏈繁榮不能代表所有產業",
-          "globalSignal": "世界銀行指出全球商品貿易年增率在 8 月升至 6.9%，但動能集中於深度參與 AI 供應鏈的經濟體；同時 10 月全球 PMI 動能略降、投入價格與交期壓力升高。",
-          "whyLeadersCare": "管理判讀：總體出口數字亮眼，可能掩蓋傳統產業需求與毛利壓力；董事會要把『科技景氣』與『整體景氣』拆開看。",
-          "taiwanMeaning": "管理建議：台灣企業應按 AI／非 AI、終端市場與客戶庫存拆分營收假設，避免把半導體榮景外推到整個投資組合。",
-          "joyceQuestion": "我們的成長判斷，有多少其實只來自 AI 供應鏈？",
+          "trendId": "tcb-europe-ceo-confidence-20261128",
+          "headline": "歐洲 CEO 信心回升但仍未跨過中性：投資應採分段承諾",
+          "globalSignal": "歐洲 CEO 信心由 40 回升至 47，但連續第五次低於中性值 50；能源成本壓力未消失。這是方向性調查，非全市場預測。",
+          "whyLeadersCare": "管理判讀：信心改善不等於可以一次押注；資本支出、招募與庫存要設計為隨訊號加碼的承諾。",
+          "taiwanMeaning": "台灣企業對歐客戶應把訂單、庫存、融資成本與能源附加費拆成週期訊號，不以單一景氣敘事決策。",
+          "joyceQuestion": "信心回升但未跨中性時，哪些投資應保留選擇權？",
           "keepWatching": [
-            "先進亞洲出口",
-            "供應商交期",
-            "非 AI 新訂單"
+            "CEO 信心 47",
+            "能源成本",
+            "投資動能"
           ],
           "aiLed": false,
-          "sourceName": "World Bank — Global Monthly November–December 2026",
-          "sourceUrl": "https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf"
+          "sourceName": "The Conference Board — CEO Confidence Europe H2 2026",
+          "sourceUrl": "https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026"
         },
         {
           "id": "read-20261128-2",
           "rank": 2,
-          "trendId": "tcb-europe-ceo-confidence-20261128",
-          "headline": "歐洲 CEO 信心回升但仍偏保守：投資復甦不等於風險解除",
-          "globalSignal": "歐洲 CEO 信心指數由半年前的 40 回升至 47，但已連續第五次低於 50 的中性線；改善來自經濟與投資條件，能源成本壓力仍在。完整報告需登入。",
-          "whyLeadersCare": "管理判讀：信心修復代表企業可能恢復選擇性投資，但採購、定價與在地化決策仍會維持高門檻。",
-          "taiwanMeaning": "管理建議：布局歐洲的台灣企業宜以客戶資本支出與實際訂單驗證復甦，不以情緒指標單獨擴產。",
-          "joyceQuestion": "歐洲信心回升時，哪些投資可以先恢復、哪些仍要等待訂單？",
+          "trendId": "wb-global-monthly-trade-20261128",
+          "headline": "AI 供應鏈帶動貿易，但交期壓力同步升高：成長與瓶頸要一起看",
+          "globalSignal": "世界銀行指出全球貨品貿易 8 月年增 6.9%，先進亞洲的出口成長接近 18%；同時供應商交期與中東航運干擾顯示供應鏈壓力仍在。",
+          "whyLeadersCare": "管理判讀：AI 相關需求可支撐訂單，但不能把高成長誤判為交期、零組件與營運資金沒有瓶頸。",
+          "taiwanMeaning": "台灣科技供應鏈應把需求上修與交付能力拆開管理，並檢查料件、航運、信用與產能的共同限制。",
+          "joyceQuestion": "訂單增加時，哪個交期或現金環節最容易先失守？",
           "keepWatching": [
-            "CEO 信心是否突破 50",
-            "能源成本",
-            "歐洲資本支出"
+            "先進亞洲出口",
+            "供應商交期",
+            "中東航運"
           ],
           "aiLed": false,
-          "sourceName": "The Conference Board — CEO Confidence for Europe H2 2026",
-          "sourceUrl": "https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026"
+          "sourceName": "World Bank — Global Monthly November-December 2026",
+          "sourceUrl": "https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf"
         },
         {
           "id": "read-20261128-3",
           "rank": 3,
-          "trendId": "bis-ai-debt-financial-stability-20261128",
-          "headline": "AI 基建開始成為財務穩定議題：成長故事要接受債務與交易對手壓測",
-          "globalSignal": "BIS 收錄的政策演說指出，AI 資料中心投資愈來愈多由債務支應，風險包括債務快速成長、循環融資網絡與複雜義務；大型 AI 企業表內債務預計年底前超過 8,000 億美元。",
-          "whyLeadersCare": "管理判讀：AI 投資不只要問採用率與生產力，也要問融資結構、集中度、電力承諾與需求不如預期時的退出成本。",
-          "taiwanMeaning": "管理建議：台灣供應鏈企業應把主要客戶資本支出品質、付款條件與訂單集中度納入授信及產能審查。",
-          "joyceQuestion": "若 AI 資本支出降速，哪個客戶與產能承諾最先影響現金？",
+          "trendId": "iea-energy-resilience-observatory-20261128",
+          "headline": "電力韌性成為營運基礎設施：把斷電風險放進營運承諾",
+          "globalSignal": "IEA 新設能源韌性觀測站；其追蹤顯示自 2022 年已記錄 150 多國約 3,000 起由極端天候及其他天然災害造成的停電事件。",
+          "whyLeadersCare": "管理判讀：電力中斷不是廠務備援問題，而是客戶承諾、資料可用性、保險與董事會風險議程。",
+          "taiwanMeaning": "台灣企業應以關鍵場址為單位，量化恢復時間、備援電力、供應商與客戶服務的連動。",
+          "joyceQuestion": "哪一個場址斷電，會先違反我們對客戶的承諾？",
           "keepWatching": [
-            "advanced computing debt",
-            "循環融資",
-            "資料中心利用率"
+            "停電事件",
+            "關鍵場址",
+            "復原時間"
           ],
-          "aiLed": true,
-          "sourceName": "BIS — Potential Financial Stability Implications of AI",
-          "sourceUrl": "https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence.pdf"
+          "aiLed": false,
+          "sourceName": "IEA — Global Observatory on Energy Sector Resilience",
+          "sourceUrl": "https://www.iea.org/news/iea-launches-global-observatory-to-help-strengthen-energy-sector-resilience"
         },
         {
           "id": "read-20261128-4",
           "rank": 4,
-          "trendId": "eu-single-market-tech-policy-20261128",
-          "headline": "歐洲把競爭力轉成市場整合工程：資本、雲端、晶片與量子要一起看",
-          "globalSignal": "歐盟單一市場路線圖把移除跨境障礙、深化資本市場與建立統一商業環境，連到 Cloud and AI Development Act、Chips Act 2.0、Quantum Act 與 AI gigafactories。多項法案仍待立法。",
-          "whyLeadersCare": "管理判讀：歐洲科技政策正在從單一合規要求轉成資本、基礎設施、採購與產業規模的整體競爭力工程。",
-          "taiwanMeaning": "管理建議：台灣企業進入歐洲時，要同步設計合規、在地夥伴、資料位置、融資與政府採購路徑。",
-          "joyceQuestion": "進入歐洲市場時，我們把政策當合規成本，還是成長通路？",
+          "trendId": "ddi-leadership-readiness-20261128",
+          "headline": "領導者耗竭與信任正在侵蝕執行力：接班梯隊是營運風險",
+          "globalSignal": "DDI 對逾 11,000 名領導者與 2,500 名 HR 專業人士的研究指出，近五分之一領導者經常感到耗竭；信任高的領導者更可能讓決策被落實。",
+          "whyLeadersCare": "管理判讀：反覆重組與高變動環境下，主管容量、信任與接班品質直接決定策略是否落地。",
+          "taiwanMeaning": "台灣企業在轉型或接班期，應同時追蹤關鍵主管負荷、授權跨度、離職風險及下一層領導者準備度。",
+          "joyceQuestion": "最關鍵的主管是否有容量帶隊穿越下一輪變動？",
           "keepWatching": [
-            "Cloud and AI Act",
-            "Chips Act 2.0",
-            "Quantum Act"
+            "主管耗竭",
+            "高層信任",
+            "接班準備度"
           ],
-          "aiLed": true,
-          "sourceName": "European Commission — One Europe, One Market roadmap",
-          "sourceUrl": "https://commission.europa.eu/topics/competitiveness/one-europe-one-market-roadmap_en"
+          "aiLed": false,
+          "sourceName": "DDI — Global Leadership Forecast 2027",
+          "sourceUrl": "https://de.ddi.com/about/media/global-leadership-forecast-2027"
         },
         {
           "id": "read-20261128-5",
           "rank": 5,
-          "trendId": "pwc-trust-leadership-20261128",
-          "headline": "CEO 信任從企業內部開始：成長敘事若避談代價，轉型會失去支持",
-          "globalSignal": "PwC 美國大型企業員工研究顯示，員工重視 CEO 的成長、留才與長期財務責任，也認為領導者較理解 AI 的成長潛力，較不了解職務、營運風險與治理護欄。研究樣本限於美國大型企業。",
-          "whyLeadersCare": "管理判讀：轉型溝通不能只講效率與願景；若不說明工作改變、風險邊界與承諾，信任會成為執行瓶頸。",
-          "taiwanMeaning": "管理建議：台灣企業在宣布 AI 或重組時，應同步回答誰受影響、如何再配置、哪些決策由人負責。",
-          "joyceQuestion": "轉型溝通是否誠實說明工作改變、風險與責任？",
+          "trendId": "bis-ai-financial-stability-20261128",
+          "headline": "AI 資本熱必須連結融資與資安壓力測試：成長不等於安全",
+          "globalSignal": "BIS 指出 AI 投資的過度投資、複雜債務與循環投資關係可能遮蔽集中風險；更自主的代理式金融交易也帶來營運、資安與法律問題。",
+          "whyLeadersCare": "管理判讀：AI 投資案不只問技術報酬，還要問融資結構、集中度、退出條件與資安責任。",
+          "taiwanMeaning": "台灣董事會應把 AI 資本支出與供應商依賴、雲端集中、資安及現金流壓力放在同一張審查表。",
+          "joyceQuestion": "AI 投資案的融資、資安與退出條件是否被同時審查？",
           "keepWatching": [
-            "CEO 可信度",
-            "留任意願",
-            "AI 護欄理解"
+            "投資集中度",
+            "債務結構",
+            "代理式交易"
           ],
-          "aiLed": false,
-          "sourceName": "PwC — 2026 Trust in Leadership Study",
-          "sourceUrl": "https://www.pwc.com/us/en/leadership-center/ceo/trust-in-leadership-what-employees-expect.html"
+          "aiLed": true,
+          "sourceName": "BIS — Navigating financial stability in the age of AI",
+          "sourceUrl": "https://www.bis.org/speeches/20261103-navigating-financial-stability-age-ai"
         },
         {
           "id": "read-20261128-6",
           "rank": 6,
-          "trendId": "tcb-board-renewal-20261128",
-          "headline": "董事會更依賴資深人選：經驗增加，認知多樣性可能下降",
-          "globalSignal": "The Conference Board 指出，2026 年 S&P 500 新任董事中首次擔任上市公司董事者降至 17.6%，前任 CEO 比重升至 23.9%；具 AI 專長的獨立董事雖倍增，仍僅 5.4%。",
-          "whyLeadersCare": "管理判讀：董事會追求立即可用的經驗時，可能犧牲新視角與未來能力；每次低周轉下的任命都更具路徑依賴。",
-          "taiwanMeaning": "管理建議：台灣企業與家族企業應用能力矩陣檢查科技、人才、地緣與接班缺口，而非只補同類型資深人脈。",
-          "joyceQuestion": "董事會補的是熟悉經驗，還是未來五年真正缺少的能力？",
+          "trendId": "eu-ai-act-enforcement-20261128",
+          "headline": "歐盟 AI Act 已進入執法階段：技術文件要變成可被查核的營運能力",
+          "globalSignal": "歐盟 AI Office 與會員國主管機關自 2026 年 8 月起具執法權，可要求資訊、模型評估與矯正措施；GPAI 相關違規可受罰。",
+          "whyLeadersCare": "管理判讀：合規不再只是法務清單，而是能否快速提出技術、供應商、透明度與責任證據的營運能力。",
+          "taiwanMeaning": "台灣對歐 AI 供應商應把模型來源、用途、風險評估、客戶告知與事件回應做成可更新的證據包。",
+          "joyceQuestion": "我們能否在要求資訊時快速交出 AI 的責任與證據？",
           "keepWatching": [
-            "首次任董事比例",
-            "董事年齡結構",
-            "AI 專長比例"
+            "資訊要求",
+            "模型評估",
+            "透明度證據"
+          ],
+          "aiLed": true,
+          "sourceName": "European Commission AI Office — Enforcement framework of the AI Act",
+          "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+        },
+        {
+          "id": "read-20261128-7",
+          "rank": 7,
+          "trendId": "mckinsey-ai-operating-model-20261128",
+          "headline": "AI 價值卡在組織設計：代理式工作需要重寫權責與人才系統",
+          "globalSignal": "McKinsey 提醒，AI 從個人生產力走向組織價值，需要把工作改以成果而非既有部門切分，並同步重建人才、變革與責任機制。",
+          "whyLeadersCare": "管理判讀：AI 專案若不改權責、流程與主管角色，工具使用增加也難形成可持續的經營成果。",
+          "taiwanMeaning": "台灣企業可先選一條端到端流程，明確界定人與 agent 的決策權、覆核與例外處理，再擴大複製。",
+          "joyceQuestion": "哪條流程應先重寫成果、權責與人機覆核？",
+          "keepWatching": [
+            "成果導向流程",
+            "人機權責",
+            "變革機制"
           ],
           "aiLed": false,
-          "sourceName": "The Conference Board — Fewer Fresh Faces Entering Corporate Boardrooms",
-          "sourceUrl": "https://www.conference-board.org/press/fewer-fresh-faces-are-entering-corporate-boardrooms"
+          "sourceName": "McKinsey — Redesigning your organization to capture AI value",
+          "sourceUrl": "https://www.mckinsey.com/~/media/mckinsey/email/leadingoff/2026/11/2026-11-16a.html"
         }
       ],
-      "writingAngles": [
-        "〈全球貿易很強，為何企業更需要兩套景氣判斷？〉",
-        "〈AI 熱潮進入資產負債表後，董事會該多問哪三題？〉",
-        "〈轉型不是只說願景：領導者如何誠實交代代價〉"
+      "risingThemes": [
+        {
+          "title": "歐洲 CEO 信心回升但仍未跨過中性：投資應採分段承諾",
+          "reason": "管理判讀：信心改善不等於可以一次押注；資本支出、招募與庫存要設計為隨訊號加碼的承諾。",
+          "taiwanMeaning": "台灣企業對歐客戶應把訂單、庫存、融資成本與能源附加費拆成週期訊號，不以單一景氣敘事決策。"
+        },
+        {
+          "title": "AI 供應鏈帶動貿易，但交期壓力同步升高：成長與瓶頸要一起看",
+          "reason": "管理判讀：AI 相關需求可支撐訂單，但不能把高成長誤判為交期、零組件與營運資金沒有瓶頸。",
+          "taiwanMeaning": "台灣科技供應鏈應把需求上修與交付能力拆開管理，並檢查料件、航運、信用與產能的共同限制。"
+        },
+        {
+          "title": "電力韌性成為營運基礎設施：把斷電風險放進營運承諾",
+          "reason": "管理判讀：電力中斷不是廠務備援問題，而是客戶承諾、資料可用性、保險與董事會風險議程。",
+          "taiwanMeaning": "台灣企業應以關鍵場址為單位，量化恢復時間、備援電力、供應商與客戶服務的連動。"
+        },
+        {
+          "title": "領導者耗竭與信任正在侵蝕執行力：接班梯隊是營運風險",
+          "reason": "管理判讀：反覆重組與高變動環境下，主管容量、信任與接班品質直接決定策略是否落地。",
+          "taiwanMeaning": "台灣企業在轉型或接班期，應同時追蹤關鍵主管負荷、授權跨度、離職風險及下一層領導者準備度。"
+        },
+        {
+          "title": "AI 資本熱必須連結融資與資安壓力測試：成長不等於安全",
+          "reason": "管理判讀：AI 投資案不只問技術報酬，還要問融資結構、集中度、退出條件與資安責任。",
+          "taiwanMeaning": "台灣董事會應把 AI 資本支出與供應商依賴、雲端集中、資安及現金流壓力放在同一張審查表。"
+        },
+        {
+          "title": "歐盟 AI Act 已進入執法階段：技術文件要變成可被查核的營運能力",
+          "reason": "管理判讀：合規不再只是法務清單，而是能否快速提出技術、供應商、透明度與責任證據的營運能力。",
+          "taiwanMeaning": "台灣對歐 AI 供應商應把模型來源、用途、風險評估、客戶告知與事件回應做成可更新的證據包。"
+        },
+        {
+          "title": "AI 價值卡在組織設計：代理式工作需要重寫權責與人才系統",
+          "reason": "管理判讀：AI 專案若不改權責、流程與主管角色，工具使用增加也難形成可持續的經營成果。",
+          "taiwanMeaning": "台灣企業可先選一條端到端流程，明確界定人與 agent 的決策權、覆核與例外處理，再擴大複製。"
+        }
       ],
-      "trendIds": [
-        "worldbank-trade-ai-concentration-20261128",
-        "tcb-europe-ceo-confidence-20261128",
-        "bis-ai-debt-financial-stability-20261128",
-        "eu-single-market-tech-policy-20261128",
-        "pwc-trust-leadership-20261128",
-        "tcb-board-renewal-20261128"
+      "learningOpportunities": [
+        {
+          "id": "learning-20261128-1",
+          "title": "分段投資與需求門檻",
+          "category": "CEO經營環境",
+          "priority": 1,
+          "heat": 97,
+          "confidence": "A",
+          "trendIds": [
+            "tcb-europe-ceo-confidence-20261128",
+            "wb-global-monthly-trade-20261128",
+            "iea-energy-resilience-observatory-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "把信心、訂單與供應壓力轉為可調整的資本、人力與庫存承諾。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成分段投資與需求門檻的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "The Conference Board — CEO Confidence Europe H2 2026",
+            "World Bank — Global Monthly November-December 2026",
+            "IEA — Global Observatory on Energy Sector Resilience"
+          ]
+        },
+        {
+          "id": "learning-20261128-2",
+          "title": "需求—交期—現金協同",
+          "category": "地緣政治與供應鏈",
+          "priority": 2,
+          "heat": 96,
+          "confidence": "A",
+          "trendIds": [
+            "wb-global-monthly-trade-20261128",
+            "tcb-europe-ceo-confidence-20261128",
+            "iea-energy-resilience-observatory-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "訂單成長期最需要同時管理交付能力與營運資金。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成需求—交期—現金協同的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "World Bank — Global Monthly November-December 2026",
+            "The Conference Board — CEO Confidence Europe H2 2026",
+            "IEA — Global Observatory on Energy Sector Resilience"
+          ]
+        },
+        {
+          "id": "learning-20261128-3",
+          "title": "關鍵場址電力韌性",
+          "category": "地緣政治與供應鏈",
+          "priority": 3,
+          "heat": 95,
+          "confidence": "A",
+          "trendIds": [
+            "iea-energy-resilience-observatory-20261128",
+            "wb-global-monthly-trade-20261128",
+            "tcb-europe-ceo-confidence-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "把斷電情境轉成服務復原、替代產能與客戶承諾。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成關鍵場址電力韌性的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "IEA — Global Observatory on Energy Sector Resilience",
+            "World Bank — Global Monthly November-December 2026",
+            "The Conference Board — CEO Confidence Europe H2 2026"
+          ]
+        },
+        {
+          "id": "learning-20261128-4",
+          "title": "領導者容量與接班風險",
+          "category": "組織與人才",
+          "priority": 4,
+          "heat": 94,
+          "confidence": "A",
+          "trendIds": [
+            "ddi-leadership-readiness-20261128",
+            "mckinsey-ai-operating-model-20261128",
+            "tcb-europe-ceo-confidence-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "把主管耗竭、信任與接班準備度做成可管理的營運指標。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成領導者容量與接班風險的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "DDI — Global Leadership Forecast 2027",
+            "McKinsey — Redesigning your organization to capture AI value",
+            "The Conference Board — CEO Confidence Europe H2 2026"
+          ]
+        },
+        {
+          "id": "learning-20261128-5",
+          "title": "AI 資本與董事會壓力測試",
+          "category": "治理與社會信任",
+          "priority": 5,
+          "heat": 93,
+          "confidence": "A",
+          "trendIds": [
+            "bis-ai-financial-stability-20261128",
+            "mckinsey-ai-operating-model-20261128",
+            "eu-ai-act-enforcement-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "整合 AI 報酬、融資、資安、組織與法規的共同審查。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成AI 資本與董事會壓力測試的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "BIS — Navigating financial stability in the age of AI",
+            "McKinsey — Redesigning your organization to capture AI value",
+            "European Commission AI Office — Enforcement framework of the AI Act"
+          ]
+        },
+        {
+          "id": "learning-20261128-6",
+          "title": "歐洲 AI 證據鏈與可信交付",
+          "category": "產業與商業模式",
+          "priority": 6,
+          "heat": 92,
+          "confidence": "A",
+          "trendIds": [
+            "eu-ai-act-enforcement-20261128",
+            "mckinsey-ai-operating-model-20261128",
+            "bis-ai-financial-stability-20261128"
+          ],
+          "targetAudience": "CEO、董事會與相關高階主管",
+          "whyNow": "把文件、透明度、產品驗收與在地交付設計成市場進入能力。",
+          "teacherProfile": "具跨部門決策與實務導入經驗的企業主管，搭配財務、法務、供應鏈或組織專家。",
+          "productStructure": [
+            "情境盤點",
+            "跨部門壓力測試",
+            "30 天行動門檻"
+          ],
+          "copywriting": "帶入企業案例，完成歐洲 AI 證據鏈與可信交付的可執行決策設計。",
+          "openingFormat": "半天案例工作坊＋30 天行動追蹤",
+          "sourceBasis": [
+            "European Commission AI Office — Enforcement framework of the AI Act",
+            "McKinsey — Redesigning your organization to capture AI value",
+            "BIS — Navigating financial stability in the age of AI"
+          ]
+        }
+      ],
+      "categoryCounts": [
+        {
+          "name": "AI投資ROI",
+          "count": 64
+        },
+        {
+          "name": "AI成本治理",
+          "count": 29
+        },
+        {
+          "name": "AI基礎建設與資料中心",
+          "count": 79
+        },
+        {
+          "name": "資本市場與金融風險",
+          "count": 102
+        },
+        {
+          "name": "Agentic AI與流程自動化",
+          "count": 23
+        },
+        {
+          "name": "資料治理與AI-ready",
+          "count": 52
+        },
+        {
+          "name": "AI規模化落地",
+          "count": 62
+        },
+        {
+          "name": "高階幕僚與決策智能",
+          "count": 46
+        },
+        {
+          "name": "AI信任與透明度",
+          "count": 90
+        },
+        {
+          "name": "董事會AI治理",
+          "count": 80
+        },
+        {
+          "name": "資安與數位韌性",
+          "count": 43
+        },
+        {
+          "name": "EU AI監管與合規",
+          "count": 52
+        },
+        {
+          "name": "地緣政治與能源風險",
+          "count": 109
+        },
+        {
+          "name": "全球低成長與通膨",
+          "count": 79
+        },
+        {
+          "name": "關稅貿易與區域布局",
+          "count": 62
+        },
+        {
+          "name": "印度與新興市場",
+          "count": 21
+        },
+        {
+          "name": "供應鏈韌性",
+          "count": 89
+        },
+        {
+          "name": "AI供應鏈與半導體",
+          "count": 56
+        },
+        {
+          "name": "歐洲AI產業政策",
+          "count": 52
+        },
+        {
+          "name": "新創與生態系合作",
+          "count": 45
+        },
+        {
+          "name": "未來工作與人機協作",
+          "count": 72
+        },
+        {
+          "name": "人才重配置與再學習",
+          "count": 64
+        },
+        {
+          "name": "CEO經營節奏與風險雷達",
+          "count": 131
+        },
+        {
+          "name": "領導力接班與心理安全",
+          "count": 59
+        },
+        {
+          "name": "高階學習產品與內容設計",
+          "count": 31
+        }
+      ],
+      "metrics": {
+        "trends": 406,
+        "sources": 171,
+        "highConfidence": 247,
+        "hotSignals": 351
+      },
+      "gaps": [
+        "Joyce 觀點為編輯草稿，待本人確認語氣與判斷。",
+        "The Conference Board、DDI 與 McKinsey 研究為調查或觀點材料，不宜直接外推所有台灣企業。",
+        "世界銀行月報為全球聚合訊號，個別產業與客戶訂單仍需自行驗證。",
+        "EU AI Act 執法細節與個案適用性應由法律顧問確認。",
+        "本輪未把付費媒體全文、影片互動或社群聲量作為核心證據。"
+      ],
+      "sourceLinks": [
+        {
+          "name": "The Conference Board — CEO Confidence Europe H2 2026",
+          "url": "https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026"
+        },
+        {
+          "name": "World Bank — Global Monthly November-December 2026",
+          "url": "https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf"
+        },
+        {
+          "name": "IEA — Global Observatory on Energy Sector Resilience",
+          "url": "https://www.iea.org/news/iea-launches-global-observatory-to-help-strengthen-energy-sector-resilience"
+        },
+        {
+          "name": "DDI — Global Leadership Forecast 2027",
+          "url": "https://de.ddi.com/about/media/global-leadership-forecast-2027"
+        },
+        {
+          "name": "BIS — Navigating financial stability in the age of AI",
+          "url": "https://www.bis.org/speeches/20261103-navigating-financial-stability-age-ai"
+        },
+        {
+          "name": "European Commission AI Office — Enforcement framework of the AI Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act"
+        },
+        {
+          "name": "McKinsey — Redesigning your organization to capture AI value",
+          "url": "https://www.mckinsey.com/~/media/mckinsey/email/leadingoff/2026/11/2026-11-16a.html"
+        }
       ]
     },
     {
