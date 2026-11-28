@@ -1,6 +1,150 @@
 window.LEADER_TREND_HISTORY = {
-  "generated_at": "2026-11-21",
+  "generated_at": "2026-11-28",
   "reports": [
+    {
+      "id": "2026-11-28",
+      "date": "2026-11-28",
+      "label": "2026-11-28 完整週報",
+      "status": "complete",
+      "summary": "Joyce 觀點草稿：本週的關鍵不是景氣好或壞，而是『繁榮高度集中、信心局部修復、風險開始跨表移動』。AI 供應鏈仍推動貿易，卻也把債務、能源與客戶集中度帶進董事會；歐洲投資氣氛回暖，但政策與市場整合能力決定誰能取得成長；組織端則提醒，領導者若只談效率、不談代價，信任與治理會成為轉型上限。",
+      "interpretation": [
+        "全球貿易的強，不等於所有產業都強；CEO 必須把 AI 與非 AI 景氣拆開管理。",
+        "歐洲 CEO 信心回升仍低於中性線，適合分段投資，不適合用單一樂觀敘事擴張。",
+        "AI 已從科技投資題進入資產負債表與金融穩定題，供應鏈也要壓測客戶融資品質。",
+        "歐洲競爭力政策把合規、資本與基礎建設綁在一起，市場進入策略不能只交給法務。",
+        "轉型的社會契約正在變重要：員工信任與董事會能力更新會決定策略能否落地。"
+      ],
+      "discussionPrompts": [
+        "我們的成長判斷，有多少其實只來自 AI 供應鏈？",
+        "歐洲信心回升時，哪些投資可以先恢復、哪些仍要等待訂單？",
+        "若 AI 資本支出降速，哪個客戶與產能承諾最先影響現金？",
+        "進入歐洲市場時，我們把政策當合規成本，還是成長通路？",
+        "轉型溝通是否誠實說明工作改變、風險與責任？"
+      ],
+      "mustReads": [
+        {
+          "id": "read-20261128-1",
+          "rank": 1,
+          "trendId": "worldbank-trade-ai-concentration-20261128",
+          "headline": "全球貿易仍強，但成長高度集中：AI 供應鏈繁榮不能代表所有產業",
+          "globalSignal": "世界銀行指出全球商品貿易年增率在 8 月升至 6.9%，但動能集中於深度參與 AI 供應鏈的經濟體；同時 10 月全球 PMI 動能略降、投入價格與交期壓力升高。",
+          "whyLeadersCare": "管理判讀：總體出口數字亮眼，可能掩蓋傳統產業需求與毛利壓力；董事會要把『科技景氣』與『整體景氣』拆開看。",
+          "taiwanMeaning": "管理建議：台灣企業應按 AI／非 AI、終端市場與客戶庫存拆分營收假設，避免把半導體榮景外推到整個投資組合。",
+          "joyceQuestion": "我們的成長判斷，有多少其實只來自 AI 供應鏈？",
+          "keepWatching": [
+            "先進亞洲出口",
+            "供應商交期",
+            "非 AI 新訂單"
+          ],
+          "aiLed": false,
+          "sourceName": "World Bank — Global Monthly November–December 2026",
+          "sourceUrl": "https://thedocs.worldbank.org/en/doc/399f7262c01cf21e4918b6b22627ac19-0050012026/related/Global-Monthly-Nov-Dec-2026.pdf"
+        },
+        {
+          "id": "read-20261128-2",
+          "rank": 2,
+          "trendId": "tcb-europe-ceo-confidence-20261128",
+          "headline": "歐洲 CEO 信心回升但仍偏保守：投資復甦不等於風險解除",
+          "globalSignal": "歐洲 CEO 信心指數由半年前的 40 回升至 47，但已連續第五次低於 50 的中性線；改善來自經濟與投資條件，能源成本壓力仍在。完整報告需登入。",
+          "whyLeadersCare": "管理判讀：信心修復代表企業可能恢復選擇性投資，但採購、定價與在地化決策仍會維持高門檻。",
+          "taiwanMeaning": "管理建議：布局歐洲的台灣企業宜以客戶資本支出與實際訂單驗證復甦，不以情緒指標單獨擴產。",
+          "joyceQuestion": "歐洲信心回升時，哪些投資可以先恢復、哪些仍要等待訂單？",
+          "keepWatching": [
+            "CEO 信心是否突破 50",
+            "能源成本",
+            "歐洲資本支出"
+          ],
+          "aiLed": false,
+          "sourceName": "The Conference Board — CEO Confidence for Europe H2 2026",
+          "sourceUrl": "https://www.conference-board.org/publications/The-Conference-Board-Measure-of-CEO-Confidence-for-Europe-by-ERT-H2-2026"
+        },
+        {
+          "id": "read-20261128-3",
+          "rank": 3,
+          "trendId": "bis-ai-debt-financial-stability-20261128",
+          "headline": "AI 基建開始成為財務穩定議題：成長故事要接受債務與交易對手壓測",
+          "globalSignal": "BIS 收錄的政策演說指出，AI 資料中心投資愈來愈多由債務支應，風險包括債務快速成長、循環融資網絡與複雜義務；大型 AI 企業表內債務預計年底前超過 8,000 億美元。",
+          "whyLeadersCare": "管理判讀：AI 投資不只要問採用率與生產力，也要問融資結構、集中度、電力承諾與需求不如預期時的退出成本。",
+          "taiwanMeaning": "管理建議：台灣供應鏈企業應把主要客戶資本支出品質、付款條件與訂單集中度納入授信及產能審查。",
+          "joyceQuestion": "若 AI 資本支出降速，哪個客戶與產能承諾最先影響現金？",
+          "keepWatching": [
+            "advanced computing debt",
+            "循環融資",
+            "資料中心利用率"
+          ],
+          "aiLed": true,
+          "sourceName": "BIS — Potential Financial Stability Implications of AI",
+          "sourceUrl": "https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence.pdf"
+        },
+        {
+          "id": "read-20261128-4",
+          "rank": 4,
+          "trendId": "eu-single-market-tech-policy-20261128",
+          "headline": "歐洲把競爭力轉成市場整合工程：資本、雲端、晶片與量子要一起看",
+          "globalSignal": "歐盟單一市場路線圖把移除跨境障礙、深化資本市場與建立統一商業環境，連到 Cloud and AI Development Act、Chips Act 2.0、Quantum Act 與 AI gigafactories。多項法案仍待立法。",
+          "whyLeadersCare": "管理判讀：歐洲科技政策正在從單一合規要求轉成資本、基礎設施、採購與產業規模的整體競爭力工程。",
+          "taiwanMeaning": "管理建議：台灣企業進入歐洲時，要同步設計合規、在地夥伴、資料位置、融資與政府採購路徑。",
+          "joyceQuestion": "進入歐洲市場時，我們把政策當合規成本，還是成長通路？",
+          "keepWatching": [
+            "Cloud and AI Act",
+            "Chips Act 2.0",
+            "Quantum Act"
+          ],
+          "aiLed": true,
+          "sourceName": "European Commission — One Europe, One Market roadmap",
+          "sourceUrl": "https://commission.europa.eu/topics/competitiveness/one-europe-one-market-roadmap_en"
+        },
+        {
+          "id": "read-20261128-5",
+          "rank": 5,
+          "trendId": "pwc-trust-leadership-20261128",
+          "headline": "CEO 信任從企業內部開始：成長敘事若避談代價，轉型會失去支持",
+          "globalSignal": "PwC 美國大型企業員工研究顯示，員工重視 CEO 的成長、留才與長期財務責任，也認為領導者較理解 AI 的成長潛力，較不了解職務、營運風險與治理護欄。研究樣本限於美國大型企業。",
+          "whyLeadersCare": "管理判讀：轉型溝通不能只講效率與願景；若不說明工作改變、風險邊界與承諾，信任會成為執行瓶頸。",
+          "taiwanMeaning": "管理建議：台灣企業在宣布 AI 或重組時，應同步回答誰受影響、如何再配置、哪些決策由人負責。",
+          "joyceQuestion": "轉型溝通是否誠實說明工作改變、風險與責任？",
+          "keepWatching": [
+            "CEO 可信度",
+            "留任意願",
+            "AI 護欄理解"
+          ],
+          "aiLed": false,
+          "sourceName": "PwC — 2026 Trust in Leadership Study",
+          "sourceUrl": "https://www.pwc.com/us/en/leadership-center/ceo/trust-in-leadership-what-employees-expect.html"
+        },
+        {
+          "id": "read-20261128-6",
+          "rank": 6,
+          "trendId": "tcb-board-renewal-20261128",
+          "headline": "董事會更依賴資深人選：經驗增加，認知多樣性可能下降",
+          "globalSignal": "The Conference Board 指出，2026 年 S&P 500 新任董事中首次擔任上市公司董事者降至 17.6%，前任 CEO 比重升至 23.9%；具 AI 專長的獨立董事雖倍增，仍僅 5.4%。",
+          "whyLeadersCare": "管理判讀：董事會追求立即可用的經驗時，可能犧牲新視角與未來能力；每次低周轉下的任命都更具路徑依賴。",
+          "taiwanMeaning": "管理建議：台灣企業與家族企業應用能力矩陣檢查科技、人才、地緣與接班缺口，而非只補同類型資深人脈。",
+          "joyceQuestion": "董事會補的是熟悉經驗，還是未來五年真正缺少的能力？",
+          "keepWatching": [
+            "首次任董事比例",
+            "董事年齡結構",
+            "AI 專長比例"
+          ],
+          "aiLed": false,
+          "sourceName": "The Conference Board — Fewer Fresh Faces Entering Corporate Boardrooms",
+          "sourceUrl": "https://www.conference-board.org/press/fewer-fresh-faces-are-entering-corporate-boardrooms"
+        }
+      ],
+      "writingAngles": [
+        "〈全球貿易很強，為何企業更需要兩套景氣判斷？〉",
+        "〈AI 熱潮進入資產負債表後，董事會該多問哪三題？〉",
+        "〈轉型不是只說願景：領導者如何誠實交代代價〉"
+      ],
+      "trendIds": [
+        "worldbank-trade-ai-concentration-20261128",
+        "tcb-europe-ceo-confidence-20261128",
+        "bis-ai-debt-financial-stability-20261128",
+        "eu-single-market-tech-policy-20261128",
+        "pwc-trust-leadership-20261128",
+        "tcb-board-renewal-20261128"
+      ]
+    },
     {
       "id": "2026-11-21",
       "date": "2026-11-21",
